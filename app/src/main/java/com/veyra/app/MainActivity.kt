@@ -1,5 +1,4 @@
 package com.veyra.app
-import android.webkit.URLUtil
 import android.app.DownloadManager
 import android.content.Context
 import android.net.Uri
@@ -29,7 +28,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import java.net.URLUtil
 
 private val Navy = Color(0xFF071426)
 private val Panel = Color(0xFF10243D)
