@@ -1,5 +1,5 @@
 package com.veyra.app
-
+import android.webkit.URLUtil
 import android.app.DownloadManager
 import android.content.Context
 import android.net.Uri
